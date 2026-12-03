@@ -1,5 +1,5 @@
 import Section from './Section'
-import { about, quote } from '../data'
+import { about } from '../data'
 
 export default function About() {
   return (
@@ -8,7 +8,6 @@ export default function About() {
         {about.map((paragraph) => (
           <p key={paragraph.slice(0, 20)}>{paragraph}</p>
         ))}
-        <blockquote>"{quote}"</blockquote>
       </div>
     </Section>
   )
